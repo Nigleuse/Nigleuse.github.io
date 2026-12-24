@@ -1,0 +1,1 @@
+var e=`/proto/traum2/`;function t(t,{foyer:n=null,level:r=null,back:i=!1}={}){let a=new URLSearchParams;n&&a.set(`foyer`,n),r!==null&&a.set(`level`,String(r)),t&&a.set(`at`,t),i&&a.set(`back`,`1`);let o=a.toString();return o?`${e}?${o}`:e}export{t};

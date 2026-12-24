@@ -1,0 +1,1 @@
+var e={key:`vorlage-foyer`,title:`Foyer`,works:[],metres:9,build({THREE:e,kit:t}){let n=new e.Group;return n.add(t.room({width:7,height:4.2,length:9,entry:!1,exit:{},skylight:!0,floor:`concrete`}).group),{group:n,rail:[{p:[0,1.6,0],look:[0,1.6,-3]},{p:[0,1.6,-9],look:[0,1.6,-12]}],exit:{position:[0,0,-9],forward:[0,0,-1],up:[0,1,0]}}}};export{e as default};

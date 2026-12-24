@@ -1,0 +1,1 @@
+export{t as room}from"./_room.ClduEETl.js";

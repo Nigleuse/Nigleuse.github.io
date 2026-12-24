@@ -1,0 +1,1 @@
+var e={key:`unmoeglich`,title:`Das Auge`,works:[`vaters-auge`,`djinn`],metres:39};export{e as t};

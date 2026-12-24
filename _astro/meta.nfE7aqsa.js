@@ -1,0 +1,1 @@
+var e={key:`drehgang`,title:`Drehgang`,works:[`fokus`],metres:20};export{e as t};

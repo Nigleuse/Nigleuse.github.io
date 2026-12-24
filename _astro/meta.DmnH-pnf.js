@@ -1,0 +1,1 @@
+var e={key:`halle`,title:`Halle`,works:[`zelebration`,`symbolismus`,`heldenreise`],metres:59};export{e as t};

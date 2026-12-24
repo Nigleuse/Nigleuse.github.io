@@ -1,0 +1,1 @@
+var e={key:`doppelraum`,title:`Doppelraum`,works:[`sonne`,`silbermond`],metres:21};export{e as t};

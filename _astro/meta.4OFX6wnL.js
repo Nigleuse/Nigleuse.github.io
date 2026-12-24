@@ -1,0 +1,1 @@
+var e={key:`vorlage`,name:`Vorlage`,line:`Eine schlichte Liste, die alles Gemeinsame einmal benutzt.`,range:`zwischen wach und Traum: nirgends, sie hat keine eigene Idee`,template:!0,views:[{id:`foyer`,path:``,label:`Foyer`},{id:`plan`,path:`plan/`,label:`Plan`},{id:`works`,path:`werke/`,label:`Werke`},{id:`walk`,path:null,label:`Rundgang`}]};export{e as t};

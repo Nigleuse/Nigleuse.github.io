@@ -1,0 +1,1 @@
+var e={key:`finale`,title:`Finale`,works:[`wellen`,`snezana`],metres:38};export{e as t};

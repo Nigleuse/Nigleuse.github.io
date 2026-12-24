@@ -1,0 +1,1 @@
+var e={key:`treppe`,title:`Treppe`,works:[`pfingstrose`,`strahlung`,`hoffnung`],metres:43};export{e as t};

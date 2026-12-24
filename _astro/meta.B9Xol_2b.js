@@ -1,0 +1,1 @@
+var e={key:`wuerfel`,title:`Würfelraum`,works:[`geordnetes-chaos`,`fragmentiert`],metres:25};export{e as t};
